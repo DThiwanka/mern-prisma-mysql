@@ -1,15 +1,29 @@
 {
   "name": "backend",
-  "version": "1.0.0",
-  "main": "index.js",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Node.js REST API using Express, Prisma, and MySQL",
+  "main": "server.js",
   "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon server.js"
+    "db:generate": "prisma generate",
+    "db:migrate:dev": "prisma migrate dev",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:migrate:status": "prisma migrate status",
+    "db:studio": "prisma studio",
+    "check": "npm audit"
   },
-  "keywords": [],
+  "keywords": [
+    "nodejs",
+    "express",
+    "prisma",
+    "mysql",
+    "rest-api"
+  ],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "@prisma/client": "^5.22.0",
     "cors": "^2.8.5",
@@ -17,8 +31,6 @@
     "express": "^4.21.1",
     "mysql2": "^3.11.4",
     "nodemon": "^3.1.7",
-    "os": "^0.1.2",
-    "prisma": "^5.22.0",
-    "react-device-detect": "^2.2.3"
+    "prisma": "^5.22.0"
   }
 }
